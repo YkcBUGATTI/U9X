@@ -1,0 +1,67 @@
+/* ==========================================================================
+   YANGWANG U9 Xtreme · Flagship Cinema Design Tokens (V2)
+   95% Obsidian Lacquer (#060608 / #FFFFFF) · 5% Dawn Champagne Gold (#C8A55B)
+   ========================================================================== */
+
+@font-face {
+  font-family: 'BUGATTI Display';
+  src: url('../fonts/bugatti-display-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Text';
+  src: url('../fonts/bugatti-text-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Text';
+  src: url('../fonts/bugatti-text-700.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BUGATTI Mono';
+  src: url('../fonts/bugatti-mono-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #060608;
+  --bg-elev: #0B0C10;
+  --ink: #FFFFFF;
+  --ink-dim: rgba(255, 255, 255, 0.68);
+  --ink-muted: rgba(255, 255, 255, 0.44);
+  --line: rgba(255, 255, 255, 0.13);
+  --line-soft: rgba(255, 255, 255, 0.09);
+
+  /* 5% Signature Accent · Dawn Champagne Gold & Discreet Track Crimson */
+  --gold: #C8A55B;
+  --gold-soft: rgba(200, 165, 91, 0.18);
+  --crimson: #C8282E;
+  --regen: #48C4E0;
+
+  /* Typography */
+  --font-display: 'BUGATTI Display', 'BUGATTI Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-body: 'BUGATTI Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'BUGATTI Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
+
+  /* Layout Rhythm */
+  --wrap-max: 1320px;
+  --gutter: clamp(24px, 5vw, 80px);
+  --header-h: 72px;
+  --section-pad: clamp(92px, 13vh, 172px);
+
+  /* Motion */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+}

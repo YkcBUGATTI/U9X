@@ -1,13 +1,13 @@
 {
-  "name": "Bugatti Tourbillon · 为永恒而生",
-  "short_name": "Tourbillon",
-  "description": "布加迪 Tourbillon 中文介绍：8.3 升自然吸气 V16 与三电机混动，1800 马力，限量 250 台。",
+  "name": "仰望 U9 Xtreme · 破晓五百，超越极致",
+  "short_name": "U9 Xtreme",
+  "description": "仰望 U9 Xtreme：阿布扎比实测极速 503.17 km/h，纽博格林北环 6:59.157，全域 1200V、易四方四电机超 3,000 PS 与云辇-X，全球限量 30 台。",
   "lang": "zh-CN",
   "start_url": "index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#050507",
-  "theme_color": "#004bfa",
+  "background_color": "#06070A",
+  "theme_color": "#06070A",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
